@@ -1,16 +1,29 @@
-## Hi there 👋
+<!-- Banner superior (capsule-render) -->
+<p align="center">
+  <img src="[https://capsule-render.vercel.app/api?type=rect&color=0:161b22,100:264653&height=120&section=header&text=Sophie&fontSize=55&fontColor=ffffff&fontAlignY=50](https://capsule-render.vercel.app/api?type=rect&color=0:161b22,100:264653&height=120&section=header&text=Sophie&fontSize=55&fontColor=ffffff&fontAlignY=50)" width="100%" />
+</p>
 
-<!--
-**q7af/q7af** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- Subtítulo estilo terminal -->
+<p align="center">
+  <code>sophie@void</code> / <code>home</code>
+</p>
 
-Here are some ideas to get you started:
+<!-- Duas colunas: ~/about e ~/machine -->
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <p><b><code>~/about</code></b></p>
+      <p>
+        I'm Sophie, from Brazil.<br><br>
+        Currently using Void Linux with driftwm. I like tweaking configs, window managers and building small tools.<br><br>
+        Also play games on Linux. :)
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <p><b><code>~/machine</code></b></p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```yaml
+os: Void Linux
+wm: driftwm (Wayland)
+gpu: NVIDIA GTX 1050 Ti
+shell: fish
