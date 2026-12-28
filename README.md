@@ -14,7 +14,7 @@
     <td width="50%" valign="top">
       <p><b><code>cat about.txt</code></b></p>
       <p>
-        I'm Sophie, from Brazil.<br><br>
+        I'm Sophie, 15 years.<br><br>
         Currently using Void Linux with driftwm. I like tweaking configs, window managers and building small tools.<br><br>
         Also play games on Linux. :)
       </p>
