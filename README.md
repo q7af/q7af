@@ -12,7 +12,7 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <p><b><code>~/about</code></b></p>
+      <p><b><code>cat about.txt</code></b></p>
       <p>
         I'm Sophie, from Brazil.<br><br>
         Currently using Void Linux with driftwm. I like tweaking configs, window managers and building small tools.<br><br>
@@ -20,7 +20,7 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <p><b><code>~/machine</code></b></p>
+      <p><b><code>cat desktop.txt/proc</code></b></p>
 
 ```yaml
 os: Void Linux
