@@ -8,7 +8,7 @@
   <code>sophie@void</code> / <code>home</code>
 </p>
 
-<!-- Duas colunas: ~/about e ~/machine -->
+<!-- Duas colunas: about.txt e desktop.txt -->
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
@@ -21,9 +21,15 @@
     </td>
     <td width="50%" valign="top">
       <p><b><code>cat desktop.txt</code></b></p>
-
-```yaml
-os: Void Linux
+      <pre><code>os: Void Linux
 wm: driftwm (Wayland)
 gpu: NVIDIA GTX 1050 Ti
-shell: fish
+shell: fish</code></pre>
+    </td>
+  </tr>
+</table>
+
+<!-- GIF animado -->
+<p align="center">
+  <img src="46a96daf42c6ee0f51193344154bc322.gif" alt="GIF animado" width="420" />
+</p>
