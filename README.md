@@ -20,7 +20,7 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <p><b><code>cat desktop.txt/proc</code></b></p>
+      <p><b><code>cat desktop.txt</code></b></p>
 
 ```yaml
 os: Void Linux
