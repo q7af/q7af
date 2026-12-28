@@ -31,5 +31,5 @@ shell: fish</code></pre>
 
 <!-- GIF animado -->
 <p align="center">
-  <img src="46a96daf42c6ee0f51193344154bc322.gif" alt="GIF animado" width="420" />
+  <img src="b817353f71a8c03e063c74d361996d10.gif" alt="GIF animado" width="420" />
 </p>
